@@ -19,9 +19,8 @@ https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/getting-started-eksctl.ht
 AWS서비스 => 보안, 자격 증명 및 규정 준수 아래 IAM => 사용자 => TEAM1 => 보안자격증명 탭 => 액세스 키
 ### aws configure 하여 다운 받은 파일 내용을 아래와 같이 입력한다.
 $ aws configure
-AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
-
-AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+AWS Access Key ID [None]: AKIAT6IQHQ7SJCE5LAPE
+AWS Secret Access Key [None]: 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
 
 Default region name [None]: ap-northeast-2
 
