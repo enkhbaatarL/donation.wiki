@@ -36,3 +36,6 @@ $ kubectl get nodes
 
 # Kubernetes On AWS | AWS Kubernetes Tutorial | AWS EKS Tutorial | AWS Training | Edureka
 https://www.youtube.com/watch?v=6H5sXQoJiso
+
+# Amazon EKS
+https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html
