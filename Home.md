@@ -32,3 +32,7 @@ $aws eks --region ap-northeast-2 update-kubeconfig --name team1-cluster
 
 ### Cluster  연동 확인
 $ kubectl get nodes
+
+
+# Kubernetes On AWS | AWS Kubernetes Tutorial | AWS EKS Tutorial | AWS Training | Edureka
+https://www.youtube.com/watch?v=6H5sXQoJiso
