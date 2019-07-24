@@ -12,8 +12,8 @@ docker build -f Dockerfile -t donate .
 ### Run docker image
 docker run -p 11007:11007 donate
 
-
 # kubectl 설치
+https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/getting-started-eksctl.html
 # aws cli 설치
 ### aws에서 access key 다운받는다.
 ### aws configure 하여 다운 받은 파일 내용을 아래와 같이 입력한다.
