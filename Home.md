@@ -1,0 +1,33 @@
+# Dockerize
+
+## Docker tookbox 설치
+### Docker image 생성
+Dockerfile url:
+https://github.com/enkhbaatarL/donation/blob/master/donate-user/Dockerfile 
+
+* jar 파일은 본인 jar 파일명으로 변경
+
+### Build dockerfile
+docker build -f Dockerfile -t donate .
+### Run docker image
+docker run -p 11007:11007 donate
+
+
+# kubectl 설치
+# aws cli 설치
+### aws에서 access key 다운받는다.
+### aws configure 하여 다운 받은 파일 내용을 아래와 같이 입력한다.
+$ aws configure
+AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
+
+AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+Default region name [None]: us-west-2
+
+Default output format [None]: json
+
+### Cluster 연동
+$aws eks --region ap-northeast-2 update-kubeconfig --name team1-cluster
+
+### Cluster  연동 확인
+$ kubectl get nodes
